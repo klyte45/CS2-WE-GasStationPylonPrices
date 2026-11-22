@@ -1,4 +1,4 @@
-<WELayout>
+﻿<WELayout>
   <children>
     <self itemName="L1">
       <transform>
@@ -44,7 +44,10 @@
         </defaultStyle>
       </self>
       <children>
-        <self itemName="Product">
+            <updateGroup>0x00001202</updateGroup>
+    <updateGroup>0x00001301</updateGroup>
+    <updateGroup>0x00000202</updateGroup>
+    <self itemName="Product">
           <transform>
             <offsetPosition x="0.9" y="0.02" z="0.03" />
             <scale x="0.6" y="0.6" z="0.05" />
@@ -58,7 +61,10 @@
         </self>
       </children>
       <children>
-        <self itemName="Price">
+            <updateGroup>0x00001202</updateGroup>
+    <updateGroup>0x00001301</updateGroup>
+    <updateGroup>0x00000202</updateGroup>
+    <self itemName="Price">
           <transform>
             <offsetPosition x="0" y="0" z="0.001" />
             <offsetRotation x="-0" y="0" z="0" />
@@ -104,7 +110,10 @@
         </defaultStyle>
       </self>
       <children>
-        <self itemName="Product">
+            <updateGroup>0x00001202</updateGroup>
+    <updateGroup>0x00001301</updateGroup>
+    <updateGroup>0x00000202</updateGroup>
+    <self itemName="Product">
           <transform>
             <offsetPosition x="0.9" y="0.02" z="0.03" />
             <scale x="0.6" y="0.6" z="0.05" />
@@ -118,7 +127,10 @@
         </self>
       </children>
       <children>
-        <self itemName="Price">
+            <updateGroup>0x00001202</updateGroup>
+    <updateGroup>0x00001301</updateGroup>
+    <updateGroup>0x00000202</updateGroup>
+    <self itemName="Price">
           <transform>
             <offsetPosition x="0" y="0" z="0.001" />
             <offsetRotation x="-0" y="0" z="0" />
@@ -188,7 +200,10 @@
         </defaultStyle>
       </self>
       <children>
-        <self itemName="Product">
+            <updateGroup>0x00001202</updateGroup>
+    <updateGroup>0x00001301</updateGroup>
+    <updateGroup>0x00000202</updateGroup>
+    <self itemName="Product">
           <transform>
             <offsetPosition x="0.9" y="0.02" z="0.03" />
             <scale x="0.6" y="0.6" z="0.05" />
@@ -202,7 +217,10 @@
         </self>
       </children>
       <children>
-        <self itemName="Price">
+            <updateGroup>0x00001202</updateGroup>
+    <updateGroup>0x00001301</updateGroup>
+    <updateGroup>0x00000202</updateGroup>
+    <self itemName="Price">
           <transform>
             <offsetPosition x="0" y="0" z="0.001" />
             <offsetRotation x="-0" y="0" z="0" />
@@ -248,7 +266,10 @@
         </defaultStyle>
       </self>
       <children>
-        <self itemName="Product">
+            <updateGroup>0x00001202</updateGroup>
+    <updateGroup>0x00001301</updateGroup>
+    <updateGroup>0x00000202</updateGroup>
+    <self itemName="Product">
           <transform>
             <offsetPosition x="0.9" y="0.02" z="0.03" />
             <scale x="0.6" y="0.6" z="0.05" />
@@ -262,7 +283,10 @@
         </self>
       </children>
       <children>
-        <self itemName="Price">
+            <updateGroup>0x00001202</updateGroup>
+    <updateGroup>0x00001301</updateGroup>
+    <updateGroup>0x00000202</updateGroup>
+    <self itemName="Price">
           <transform>
             <offsetPosition x="0" y="0" z="0.001" />
             <offsetRotation x="-0" y="0" z="0" />
@@ -332,7 +356,10 @@
         </defaultStyle>
       </self>
       <children>
-        <self itemName="Product">
+            <updateGroup>0x00001202</updateGroup>
+    <updateGroup>0x00001301</updateGroup>
+    <updateGroup>0x00000202</updateGroup>
+    <self itemName="Product">
           <transform>
             <offsetPosition x="0.9" y="0.02" z="0.03" />
             <scale x="0.6" y="0.6" z="0.05" />
@@ -346,7 +373,10 @@
         </self>
       </children>
       <children>
-        <self itemName="Price">
+            <updateGroup>0x00001202</updateGroup>
+    <updateGroup>0x00001301</updateGroup>
+    <updateGroup>0x00000202</updateGroup>
+    <self itemName="Price">
           <transform>
             <offsetPosition x="0" y="0" z="0.001" />
             <offsetRotation x="-0" y="0" z="0" />
@@ -392,7 +422,10 @@
         </defaultStyle>
       </self>
       <children>
-        <self itemName="Product">
+            <updateGroup>0x00001202</updateGroup>
+    <updateGroup>0x00001301</updateGroup>
+    <updateGroup>0x00000202</updateGroup>
+    <self itemName="Product">
           <transform>
             <offsetPosition x="0.9" y="0.02" z="0.03" />
             <scale x="0.6" y="0.6" z="0.05" />
@@ -406,7 +439,10 @@
         </self>
       </children>
       <children>
-        <self itemName="Price">
+            <updateGroup>0x00001202</updateGroup>
+    <updateGroup>0x00001301</updateGroup>
+    <updateGroup>0x00000202</updateGroup>
+    <self itemName="Price">
           <transform>
             <offsetPosition x="0" y="0" z="0.001" />
             <offsetRotation x="-0" y="0" z="0" />
